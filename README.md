@@ -4,11 +4,12 @@
 
 **CS student at UIC · Full-stack developer (React, TypeScript, ASP.NET Core) · Learning cybersecurity**
 
-I'm a sophomore studying Computer Science at the University of Illinois Chicago. TODO: one or two sentences on how you actually got into programming (a class, a game you wanted to mod, a friend, etc.).
-
-Right now I split my time between building web apps and learning security. I'm an intern at ACIM, where I TODO: what you do there. On the security side, I've been working through the OverTheWire wargames (currently Natas, the web security set), and I'm turning an old laptop into a homelab so I can practice networking and attack/defense on my own machines instead of just reading about it. I also play fingerstyle guitar, which is where the idea for GuitarConversion came from.
-
+I'm a sophomore studying Computer Science at the University of Illinois Chicago, focused on software engineering and cybersecurity. I like building things end to end, from the backend and data layer up to the UI someone actually clicks on.
+ 
+Right now I split my time between building web apps and learning security. I've been interning at ACIM since October 2026. On the security side, I've been working through the OverTheWire wargames (currently Natas, the web security set), and I'm turning an old laptop into a homelab so I can practice networking and attack/defense on my own machines instead of just reading about it. I also play fingerstyle guitar, which is where the idea for GuitarConversion came from.
+ 
 I'm looking for a software engineering or security internship for summer 2027. If you're hiring, or just want to talk about any of this, my contact info is at the bottom.
+
 
 ## Projects
 
