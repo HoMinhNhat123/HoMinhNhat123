@@ -30,4 +30,4 @@ An open-source framework for collaborative urban visual analytics from the [Urba
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ho-minh-nhat-nguyen-204a983ab) · [Email](mailto:TODO@uic.edu)
+[LinkedIn](https://www.linkedin.com/in/ho-minh-nhat-nguyen-204a983ab) · [Email](hnguy119@uic.edu)
