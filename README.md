@@ -21,6 +21,7 @@ TODO: one sentence on what it does for a guitarist. I built the frontend in Reac
 An open-source framework for collaborative urban visual analytics from the [Urban Toolkit](https://github.com/urban-toolkit) group (published in IEEE TVCG). I built a data pipeline with Flask and DuckDB so users can query and transform their data right inside the workflow UI, along with the React/TypeScript frontend that connects to it. I also built a RAG pipeline (8 API endpoints) that lets the built-in LLM answer questions using uploaded PDFs, Markdown, and Excel files, and added LLM tools that suggest runnable Python and Vega code based on what's on the user's canvas. While writing frontend tests, I tracked down 3 bugs that were breaking the frontend.
 
 If you want to see specifically my commits, go to the branch SoftArtifactNode of my forked repo
+
 *Python, Flask, DuckDB, React, TypeScript, RAG, LLMs*
 
 ## Skills
