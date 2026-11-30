@@ -14,7 +14,8 @@ I'm looking for a software engineering or security internship for summer 2027. I
 ## Projects
 
 **[GuitarConversion](https://github.com/HoMinhNhat123/GuitarConversion)**
-TODO: one sentence on what it does for a guitarist. I built the frontend in React + TypeScript with Vite and the backend as an ASP.NET Core Web API on .NET 10. A single `npm run dev` starts both.
+Turn sheet music (PDF or MusicXML) into guitar tab you can actually play. It finds the melody and bass, picks fingerings a real hand can reach, and plays the result in the browser.
+Video Implementation: Turn sheet music (PDF or MusicXML) into guitar tab you can actually play. It finds the melody and bass, picks fingerings a real hand can reach, and plays the result in the browser. React + ASP.NET Core (.NET 10) + Audiveris.
 *React, TypeScript, C#, ASP.NET Core, REST API*
 
 **[Curio](https://github.com/HoMinhNhat123/curio)**
