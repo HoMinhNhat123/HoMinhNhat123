@@ -15,7 +15,9 @@ I'm looking for a software engineering or security internship for summer 2027. I
 
 **[GuitarConversion](https://github.com/HoMinhNhat123/GuitarConversion)**
 Turn sheet music (PDF or MusicXML) into guitar tab you can actually play. It finds the melody and bass, picks fingerings a real hand can reach, and plays the result in the browser.
+
 Video Implementation: https://drive.google.com/file/d/1rDYS-2O2lVheCN4TPw45rfK4tRA24lJv/view?usp=sharing
+
 *React, TypeScript, C#, ASP.NET Core, REST API*
 
 **[Curio](https://github.com/HoMinhNhat123/curio)**
